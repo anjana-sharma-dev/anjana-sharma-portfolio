@@ -39,7 +39,7 @@ export const portfolioData = {
     email: "mailto:sharma.anjana1021@gmail.com",
   },
   // Add "/Anjana_Sharma_Resume.pdf" (after placing the PDF in public/) or a Google Drive link to show the Resume button
-  resumeUrl: "https://drive.google.com/file/d/1KHDQBhVO13pRNLMmeVPhxY2OUGJ8NdTH/view?usp=drive_link",
+  resumeUrl: "https://drive.google.com/file/d/1DLNwImbiTlvBoXz509TNSf3fPxEUOecr/view?usp=drive_link",
   highlights: [
     { value: "3.5+ Yrs", label: "Backend & Full-Stack Experience" },
     { value: "~80%", label: "Faster Page Loads (N+1 & Pagination)" },
