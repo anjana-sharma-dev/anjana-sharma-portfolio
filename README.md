@@ -1,5 +1,7 @@
 # Anjana Sharma — Developer Portfolio
 
+🌐 **Live Site:** [anjana-sharma-portfolio.vercel.app](https://anjana-sharma-portfolio.vercel.app)
+
 Personal developer portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **Lucide Icons**, configured for zero-config deployment on **Vercel**.
 
 ## Local Development
